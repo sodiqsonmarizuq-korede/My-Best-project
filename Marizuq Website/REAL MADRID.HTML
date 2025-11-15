@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+ body{
+    font-family: Arial, Helvetica, sans-serif;
+     background-color: lightblue;
+    text-align: center;
+ }
+
+
+ h1{
+    color: brown;
+ }
+table{
+   margin: 20px auto;
+   border-collapse:collapse ;
+   width: 60%;
+}
+ th,td{
+    border: 1px solid black;
+    color: green;
+ }
+ 
+
+</style>
+</head>
+<body>
+    <h1 id="name">list of players</h1>
+     <table border="3px">
+     <tr>
+        <td>Number</td>
+        <td>players</td>
+        <td>country</td>
+     </tr>  
+
+
+     <tr>
+     <td>1</td>
+     <td>THIBAUT COURTUIOS</td>
+     <td>Belgium</td>
+     </tr>
+
+ <tr>
+     <td>2</td>
+     <td>Dani Carvajal</td>
+     <td>Spain</td>
+     </tr>
+
+ <tr>
+     <td>3</td>
+     <td>Eder Militao</td>
+     <td>Brazil</td>
+     </tr>
+
+
+     </table>
+     <button onclick="changeColor()">Click me  change Color</button>
+
+     <button onclick="changeh1()">changeh1</button>
+
+ <script>
+    function changeColor(){
+
+        document.getElementById("name").style.color="green";
+    }
+ function changeh1(){
+    document.getElementById("name").style.color="blue";
+ }
+
+
+ </script>
+
+    </body>
+</html>

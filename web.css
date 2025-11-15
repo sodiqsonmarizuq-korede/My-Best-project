@@ -1,0 +1,59 @@
+ body{
+    background-color: white;
+    text-align: center
+     }   
+
+
+.line{
+margin: 15px;
+
+  
+}
+
+
+.line a{
+  margin: 14px;
+  padding: 14px, 28px;
+  color: black;
+  border-radius: 10px;
+   display: inline-block;
+   transition: 0.1s;
+   font-size: 0.5cm;
+   text-decoration: none;
+
+}
+ 
+.web{
+ margin:15px ;    
+}
+
+.web a{
+  display: inline-block;
+  font-size: 0.5cm;
+  padding: auto;
+  transition: 0.1s;
+  border-radius:10px;
+  margin: 13px;
+padding: 13px, 26px;
+  text-decoration: none;
+ background: black;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

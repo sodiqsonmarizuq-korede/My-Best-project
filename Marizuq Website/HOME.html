@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+<style>
+body{
+  font-family: Arial, Helvetica, sans-serif;
+   background-color: lightblue;
+  text-align: center;
+}
+
+
+h1{
+    color: brown;
+}
+table{
+  margin: 20px  auto;
+  border-collapse:collapse;
+   width: 60%;
+}
+th,td{
+    border: 1px solid black;
+    color: white;
+}
+
+</style>
+</head>
+<body>
+  <h1 id="name">List of Food</h1>
+      <table border="2px">
+   <tr>
+    <td>number</td>
+  <td>food</td>
+   <td>price</td>
+
+
+   </tr>
+     <td>1</td>
+    <td>rice</td>
+    <td>#3000</td>
+ </tr>
+
+  <tr>
+   <td>2</td>
+   <td>Yam</td>
+    <td>#6000</td>
+
+  </tr>
+ <td>3</td>
+  <td>beans</td>
+  <td>#8000</td>
+  </tr>
+      </table>
+<button onclick="changeColor()">Click me change Color</button>
+
+<button onclick="changeh1()">changeh1</button>
+
+<script>
+  function changeColor(){
+
+    document.body.style.backgroundColor= "yellow";
+        
+  }
+  function changeh1(){
+   document.getElementById("name").style.color="green";
+  }
+  
+</script>
+
+
+
+
+</body>
+</html>
